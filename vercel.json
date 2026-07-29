@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://karoma-listino-digitale.vincy-b1.chatgpt.site/$1"
+    }
+  ]
+}
